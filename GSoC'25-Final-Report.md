@@ -1,5 +1,5 @@
 [<img width="100" src="https://cdn.simpleicons.org/googlesummerofcode" />](#) &nbsp;[<img width="100" src="https://www.gstatic.com/images/branding/productlogos/chrome_chromium/v8/192px.svg" />](#)  
-Google Summer of Code 2025 for Chromium  
+Google Summer of Code 2025 with Chromium  
 
 # 🚀 Chrome Extension APIs
 Hello, this is Amit! I created this repository as a dedicated hub for my final work product submission, which illustrates and highlights my contributions to Chromium during Google Summer of Code - 2025.  
