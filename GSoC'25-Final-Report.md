@@ -33,8 +33,8 @@ Main focus areas:
     <td align="center"><b>After</b></td>
   </tr>
   <tr>
-    <td><img src="assets/warnings_before.png" width="400"/></td>
-    <td><img src="assets/warnings_after.png" width="400"/></td>
+    <td><img src="https://github.com/AmitStredz/gsoc25/blob/9c2a7df8b39f5f31d031cd35bd0845667e7215f1/assets/warnings_before.png?raw=true" width="400"/></td>
+    <td><img src="https://github.com/AmitStredz/gsoc25/blob/9c2a7df8b39f5f31d031cd35bd0845667e7215f1/assets/warnings_after.png?raw=true" width="400"/></td>
   </tr>
 </table>
 
@@ -56,8 +56,8 @@ Main focus areas:
     <td align="center"><b>After</b></td>
   </tr>
   <tr>
-    <td><img src="assets/devtools_before.png" width="400"/></td>
-    <td><img src="assets/devtools_after.png" width="400"/></td>
+    <td><img src="https://raw.githubusercontent.com/AmitStredz/gsoc25/9c2a7df8b39f5f31d031cd35bd0845667e7215f1/assets/devtools_before.png" width="400"/></td>
+    <td><img src="https://raw.githubusercontent.com/AmitStredz/gsoc25/9c2a7df8b39f5f31d031cd35bd0845667e7215f1/assets/devtools_after.png" width="400"/></td>
   </tr>
 </table>
 
