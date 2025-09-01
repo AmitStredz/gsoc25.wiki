@@ -167,6 +167,14 @@ I am deeply grateful to my mentors:
 
 for their guidance, patience, and detailed reviews. Every discussion helped me sharpen my approach and think like a browser engineer.  
 
+<div align="center">
+
+| ![](https://lh3.googleusercontent.com/a-/ALV-UjUzUEflsvjipGd7cvZEsFUHskmlfPymb4qDCb2t3fhdt4oaM5iB=s160-p-k-rw-no) | ![](https://avatars.githubusercontent.com/u/297660?v=4) | ![](https://lh3.googleusercontent.com/a-/ALV-UjWTqIdwc30XPXzudx8IHbPc2GZiXWXXPs5sXTWwp6sU6ks_yJuLKA=s160-p-k-rw-no) |
+|:---:|:---:|:---:|
+| **Oliver Dunk**<br>[✉️ Email](mailto:oliverdunk@google.com)<br>[🔗 GitHub](https://github.com/oliverdunk) | **Solomon Kinard**<br>[✉️ Email](mailto:solomonkinard@google.com)<br>[🔗 GitHub](https://github.com/solomonkinard) | **Sreeja Kamishetty**<br>[✉️ Email](mailto:sreejakshetty@google.com)<br>[🔗 GitHub](https://github.com/sreejakamishetty) |
+
+</div>
+
 ---
 
 ## 📌 A Quick Recap of My GSoC Journey  
