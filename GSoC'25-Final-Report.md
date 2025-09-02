@@ -171,7 +171,7 @@ for their guidance, patience, and detailed reviews. Every discussion helped me s
 
 <div align="center">
 
-| ![](https://lh3.googleusercontent.com/a-/ALV-UjUzUEflsvjipGd7cvZEsFUHskmlfPymb4qDCb2t3fhdt4oaM5iB=s160-p-k-rw-no) | ![](https://avatars.githubusercontent.com/u/297660?v=4) | ![](https://lh3.googleusercontent.com/a-/ALV-UjWTqIdwc30XPXzudx8IHbPc2GZiXWXXPs5sXTWwp6sU6ks_yJuLKA=s160-p-k-rw-no) |
+| ![](https://media.licdn.com/dms/image/v2/D5603AQGXTUox6juZCg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731948716336?e=1759968000&v=beta&t=y7-1j3JbGeSgN_wmHmjuuUveu0Q2RHHeqNcGZhfSyV0) | ![](https://avatars.githubusercontent.com/u/297660?v=4) | ![](https://lh3.googleusercontent.com/a-/ALV-UjWTqIdwc30XPXzudx8IHbPc2GZiXWXXPs5sXTWwp6sU6ks_yJuLKA=s160-p-k-rw-no) |
 |:---:|:---:|:---:|
 | **Oliver Dunk**<br>[✉️ Email](mailto:oliverdunk@google.com)<br>[🔗 GitHub](https://github.com/oliverdunk) | **Solomon Kinard**<br>[✉️ Email](mailto:solomonkinard@google.com)<br>[🔗 GitHub](https://github.com/solomonkinard) | **Sreeja Kamishetty**<br>[✉️ Email](mailto:sreejakshetty@google.com)<br>[🔗 GitHub](https://github.com/sreejakamishetty) |
 
