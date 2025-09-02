@@ -177,7 +177,7 @@ for their guidance, patience, and detailed reviews. Every discussion helped me s
 
 </div>
 
----t
+---
 
 ## 📌 A Quick Recap of My GSoC Journey  
 - 🚀 Contributed to the **Chromium codebase** for GSoC’25 under the Chrome Extensions team.  
